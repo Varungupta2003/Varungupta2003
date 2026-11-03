@@ -19,7 +19,7 @@ I build AI systems that are practical, explainable, and grounded in real enginee
 ![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
 
-**AI/ML:** Prompt Engineering · Agentic AI · Multi-Agent Systems · TF-IDF · NLP · SMOTE · Model Evaluation · Threshold Optimisation · Structured Outputs · Responsible AI · RAG Concepts
+**AI/ML:** Prompt Engineering · Agentic AI · Multi-Agent Systems · TF-IDF · NLP · SMOTE · Model Evaluation · Threshold Optimisation · Structured Outputs · Responsible AI · RAG (FAISS)
 
 ---
 
@@ -27,6 +27,7 @@ I build AI systems that are practical, explainable, and grounded in real enginee
 
 | Project | What it does | Key result | Stack |
 |---------|-------------|------------|-------|
+| [📄 RAG Document Q&A Assistant](https://github.com/Varungupta2003/rag-document-assistant) · [Live demo](https://rag-document-assistant-8zgpjczxjkycapgpftb3zm.streamlit.app/) | Upload a PDF, ask questions, get answers grounded in the document with source chunks and similarity scores shown | Deployed RAG app, built without LangChain | Python · FAISS · sentence-transformers · Groq · Streamlit |
 | [🤖 AI Code Reviewer](https://github.com/Varungupta2003/AI-CODE-REVIEWER) | Multi-agent code review — logic, quality & improvement agents coordinated via Python pipeline | Structured findings across 3 review dimensions | Python · Prompt Engineering · Structured Outputs |
 | [🛡️ Bias Review Agent](https://github.com/Varungupta2003/BIAS-REVIEW-AGENT) | Detects bias, framing risk, and fairness issues in text using specialist LLM-based agents | Repeatable responsible AI evaluation framework | Python · Responsible AI · LLM |
 | [🎫 Customer Ticket Classifier](https://github.com/Varungupta2003/CUSTOMER-TICKET-CLASSIFIER) | NLP classification pipeline with Streamlit dashboard — single and batch mode | End-to-end deployed ML product | Python · TF-IDF · scikit-learn · Streamlit |
@@ -36,7 +37,6 @@ I build AI systems that are practical, explainable, and grounded in real enginee
 
 ## 🏗️ Currently Building
 
-- **RAG Q&A System** — LangChain + ChromaDB + OpenAI, document retrieval with grounded generation
 - **FastAPI Model Serving** — wrapping the Ticket Classifier as a REST API endpoint
 
 ---
@@ -70,4 +70,4 @@ I build AI systems that are practical, explainable, and grounded in real enginee
 
 📍 London, UK · Open to AI Engineer, ML Engineer, NLP Engineer, and Data Scientist roles across the UK
 
-> **Right to work in the UK — no visa sponsorship required.**
+> **UK Graduate visa (1 Oct 2026 – 1 Oct 2028): full right to work in the UK, no sponsorship needed until October 2028.**
