@@ -7,6 +7,9 @@ I build AI and machine-learning systems that are tested, explained and honest ab
 **Looking for:** AI Engineer, ML Engineer, Data Scientist and Software Engineer roles in the UK (open to relocating anywhere in the UK, and to Europe). I hold a UK Graduate visa valid until 1 October 2028.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Varun_Gupta-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-gupta-6311202a7/)
+[![GitHub](https://img.shields.io/badge/GitHub-Varungupta2003-181717?logo=github&logoColor=white)](https://github.com/Varungupta2003)
+[![Portfolio](https://img.shields.io/badge/Portfolio-varungupta2003.github.io-4B5563)](https://varungupta2003.github.io)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Varungupta2003-FFA116?logo=leetcode&logoColor=white)](https://leetcode.com/u/Varungupta2003/)
 [![Email](https://img.shields.io/badge/Email-varungupta.ml@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:varungupta.ml@gmail.com)
 
 ---
