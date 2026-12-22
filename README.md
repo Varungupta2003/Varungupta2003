@@ -1,73 +1,69 @@
-# Hi, I'm Varun Gupta 👋
+# Varun Gupta
 
-**MSc Artificial Intelligence** — University of East London, 2026 · Based in London, UK
+**MSc Artificial Intelligence** (University of East London, Distinction, 2026) · London, UK
 
-I build AI systems that are practical, explainable, and grounded in real engineering — not just model experiments. My focus is on **agentic AI workflows**, **NLP pipelines**, and **responsible AI evaluation**.
+I build AI and machine-learning systems that are tested, explained and honest about their limits. My focus is applied ML and data work in finance: risk modelling, retrieval-augmented question answering and forecasting.
 
----
-
-## 🔧 Tech Stack
-
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?logo=amazon-aws&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?logo=postgresql&logoColor=white)
-
-**AI/ML:** Prompt Engineering · Agentic AI · Multi-Agent Systems · TF-IDF · NLP · SMOTE · Model Evaluation · Threshold Optimisation · Structured Outputs · Responsible AI · RAG (FAISS)
-
----
-
-## 🚀 Featured Projects
-
-| Project | What it does | Key result | Stack |
-|---------|-------------|------------|-------|
-| [📄 RAG Document Q&A Assistant](https://github.com/Varungupta2003/rag-document-assistant) · [Live demo](https://rag-document-assistant-8zgpjczxjkycapgpftb3zm.streamlit.app/) | Upload a PDF, ask questions, get answers grounded in the document with source chunks and similarity scores shown | Deployed RAG app, built without LangChain | Python · FAISS · sentence-transformers · Groq · Streamlit |
-| [🤖 AI Code Reviewer](https://github.com/Varungupta2003/AI-CODE-REVIEWER) | Multi-agent code review — logic, quality & improvement agents coordinated via Python pipeline | Structured findings across 3 review dimensions | Python · Prompt Engineering · Structured Outputs |
-| [🛡️ Bias Review Agent](https://github.com/Varungupta2003/BIAS-REVIEW-AGENT) | Detects bias, framing risk, and fairness issues in text using specialist LLM-based agents | Repeatable responsible AI evaluation framework | Python · Responsible AI · LLM |
-| [🎫 Customer Ticket Classifier](https://github.com/Varungupta2003/CUSTOMER-TICKET-CLASSIFIER) | NLP classification pipeline with Streamlit dashboard — single and batch mode | End-to-end deployed ML product | Python · TF-IDF · scikit-learn · Streamlit |
-| [💳 Credit Card Fraud Detection](https://github.com/Varungupta2003/CREDIT-CARD-FRAUD-DETECTION) | Fraud detection on 284,807 transactions with SMOTE and threshold optimisation | Recall improved from **76% → 90%+** | Python · Pandas · scikit-learn |
-
----
-
-## 🏗️ Currently Building
-
-- **FastAPI Model Serving** — wrapping the Ticket Classifier as a REST API endpoint
-
----
-
-## 📊 More Projects
-
-| Project | Domain | Stack |
-|---------|--------|-------|
-| [Customer Churn Analysis](https://github.com/Varungupta2003/CUSTOMER-CHURN-AND-BEHAVIOUR-ANALYSIS) | Agent-based churn prediction | Python · scikit-learn · Agentic AI |
-| [Spam Email Detection](https://github.com/Varungupta2003/SPAM-EMAIL-DETECTION) | NLP spam/phishing classifier | Python · TF-IDF · Multi-agent |
-| [IT Helpdesk Agent](https://github.com/Varungupta2003/IT-HELPDESK-AGENT) | ML ticket classification + escalation | Python · scikit-learn |
-| [Urban Transport Analytics](https://github.com/Varungupta2003/urban-transport-spark-benchmark) | Big data benchmarking dashboard | Python · PySpark · Streamlit |
-| [AI Fitness Planner](https://github.com/Varungupta2003/AI-FITNESS-PLANNER) | Personalised 30-day plan via multi-agent AI | Python · Agentic AI |
-| [Research Paper Summariser](https://github.com/Varungupta2003/PROJECT-2-RESEARCH-PAPER-SUMMARISER-AGENT) | Academic paper analysis + flashcards | Python · NLP · Agents |
-
----
-
-## 🎓 Certifications
-
-- AWS Introduction to Machine Learning
-- Databricks Accredited Generative AI Fundamentals
-- AWS Machine Learning Terminology and Process
-- MATLAB Machine Learning Onramp
-
----
-
-## 📫 Connect
+**Looking for:** AI Engineer, ML Engineer, Data Scientist and Software Engineer roles in the UK (open to relocating anywhere in the UK, and to Europe). I hold a UK Graduate visa valid until 1 October 2028.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Varun_Gupta-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/varun-gupta-6311202a7/)
 [![Email](https://img.shields.io/badge/Email-varungupta.ml@gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:varungupta.ml@gmail.com)
 
-📍 London, UK · Open to AI Engineer, ML Engineer, NLP Engineer, and Data Scientist roles across the UK
+---
 
-> **UK Graduate visa (1 Oct 2026 – 1 Oct 2028): full right to work in the UK, no sponsorship needed until October 2028.**
+## Featured projects
+
+### [UK Bank Stress Test](https://github.com/Varungupta2003/uk-bank-stress-test) · [live demo](https://uk-bank-stress-test.streamlit.app)
+Applies the Bank of England 2025 stress scenario to Barclays, HSBC, Lloyds and NatWest using public reports. In my model each bank's CET1 ratio falls by 1.3 to 1.6 points and none drops below 12.4%. The Bank's own test shows falls of 2.5 to 4.7 points, so my model understates the stress: it spreads losses over five years (12-13% in year 1 against 52%) and leaves out trading losses. Assumptions were fixed before the Bank's results were opened. Includes tests and a two-page risk briefing.
+`Python` `pandas` `Streamlit` `pytest` `GitHub Actions`
+
+### [Financial Filings Analyst Agent](https://github.com/Varungupta2003/financial-filings-agent)
+An agent that answers questions over 2,267 pages of six bank annual reports, with page-level citations and human approval before a report is exported. Fusing BM25 with dense search raised retrieval hit@5 from 0.53 to 0.71 on 66 hand-checked questions. A LoRA fine-tune of Qwen2.5-1.5B raised cited answers from 5% to 97%, while numeric accuracy fell from 0.67 to 0.59; both results are reported.
+`Python` `RAG` `FAISS` `LoRA` `FastAPI` `Docker` `CI`
+
+### [Retail Demand Forecasting](https://github.com/Varungupta2003/retail-demand-forecast)
+Weekly forecasts on M5 Walmart data with SQL feature engineering on Postgres and LightGBM. WAPE fell from 0.527 to 0.344 (35% lower) against a same-week-last-year baseline, on 1,000 series over 24 held-out weeks.
+`Python` `SQL` `Postgres` `LightGBM` `FastAPI` `Streamlit` `Docker` `CI`
+
+### [Market Risk Engine](https://github.com/Varungupta2003/market-risk-engine)
+One-day 99% VaR and expected shortfall (historical, parametric and Monte Carlo) with rolling backtests, and GARCH against LightGBM volatility forecasts.
+`Python` `Jupyter` `GARCH` `LightGBM`
+
+### [RAG Document Assistant](https://github.com/Varungupta2003/rag-document-assistant) · [live demo](https://rag-document-assistant-8zgpjczxjkycapgpftb3zm.streamlit.app/)
+Upload a PDF, ask questions and get answers grounded in the document, with the source chunks shown. Built without LangChain.
+`Python` `FAISS` `sentence-transformers` `Groq` `Streamlit`
+
+### [Fake Review Detection](https://github.com/Varungupta2003/fake-review-detection)
+Stylometric baseline against fine-tuned BERT and a hybrid model on the Ott et al. corpus, compared with McNemar tests and explained with SHAP.
+`Python` `BERT` `SHAP` `scikit-learn`
+
+---
+
+## Skills
+
+| Area | Tools |
+|------|-------|
+| Languages | Python, SQL |
+| Machine learning | scikit-learn, PyTorch, LightGBM, NLP (TF-IDF, BERT) |
+| LLM systems | RAG (FAISS, sentence-transformers), LLM agents, prompt engineering |
+| Engineering | FastAPI, Docker, Git and GitHub, pytest, GitHub Actions |
+| Data and apps | Postgres, Streamlit, PySpark |
+
+## Certifications
+
+AWS Introduction to Machine Learning · AWS Machine Learning Terminology and Process · Databricks Accredited Generative AI Fundamentals · MATLAB Machine Learning Onramp
+
+---
+
+## More projects
+
+| Project | What it is |
+|---------|-----------|
+| [AI Code Reviewer](https://github.com/Varungupta2003/AI-CODE-REVIEWER) | Multi-agent code review with structured JSON outputs |
+| [Bias Review Agent](https://github.com/Varungupta2003/BIAS-REVIEW-AGENT) | Flags framing risk and bias in text with multi-agent LLM reasoning |
+| [Customer Ticket Classifier](https://github.com/Varungupta2003/CUSTOMER-TICKET-CLASSIFIER) | TF-IDF and logistic regression with a Streamlit dashboard |
+| [Credit Card Fraud Detection](https://github.com/Varungupta2003/CREDIT-CARD-FRAUD-DETECTION) | Fraud detection on 284,807 transactions with imbalance handling |
+| [Urban Transport Spark Benchmark](https://github.com/Varungupta2003/urban-transport-spark-benchmark) | PySpark analytics and dataset-size benchmarking |
+| [Customer Churn Analysis](https://github.com/Varungupta2003/CUSTOMER-CHURN-AND-BEHAVIOUR-ANALYSIS) | Agent-based churn prediction pipeline |
+| [Spam Email Detection](https://github.com/Varungupta2003/SPAM-EMAIL-DETECTION) | Multi-agent spam and phishing classifier |
+| [IT Helpdesk Agent](https://github.com/Varungupta2003/IT-HELPDESK-AGENT) | Ticket classification and escalation summaries |
